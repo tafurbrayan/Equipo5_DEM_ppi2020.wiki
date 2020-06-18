@@ -83,3 +83,22 @@ personas afectadas?
 -No
 
 -No lo se
+
+# Requisitos funcionales y no funcionales
+## Requisitos funcionales
+
+● El cliente va a tener un registro de usuario anónimo si lo desea
+
+● El usuario hará una encuesta para detectar su nivel de estrés emocional y
+dependiendo de los resultados, el sistema generará una alerta tipo semáforo
+
+● Los usuarios podrán interactuar con un foro en el que las personas pueden
+comunicar sus problemas
+
+● El usuario se encontrará con una página de información didáctica sobre cómo tener
+una mejor salud mental
+
+● Los usuarios podrán resolver sus dudas sobre la app por medio de un correo que les
+brindara el sistema
+
+##Requisitos no funcionales
