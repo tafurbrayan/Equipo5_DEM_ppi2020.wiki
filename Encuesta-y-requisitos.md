@@ -101,4 +101,16 @@ una mejor salud mental
 ● Los usuarios podrán resolver sus dudas sobre la app por medio de un correo que les
 brindara el sistema
 
-##Requisitos no funcionales
+## Requisitos no funcionales
+
+● El sistema debe ser capaz de guardar los datos personales e incrementar la
+seguridad del usuario
+
+● El sistema debe contar con manuales de usuario estructurados adecuadamente
+
+● Los correos enviados por medio del sistema no pueden superar las 22mb
+
+● El sistema será hecho para aplicativos móviles
+
+● El sistema tendrá una disponibilidad del 95% durante el año debido a que usaremos
+un día de cada mes para hacer mantenimiento y reparación
