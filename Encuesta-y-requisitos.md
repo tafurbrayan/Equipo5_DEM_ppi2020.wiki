@@ -7,27 +7,33 @@ ansiedad, adicciones, etc?
 -Si
 -No
 -No lo se
+
 B)¿En tu familia se han visto casos de desempleo liberando así la angustia en tu hogar?
 -Si
 -No
 -Cambio de empleo
+
 C)¿En tu casa suelen no haber conflictos que te hagan daño psicológicamente?
 -Si
 -No
 -Pocas veces
+
 D)¿Ha dejado de hacer alguna actividad recreativa por la cuarentena? (Un hobby)
 -Si
 -No
 -Muchos Hobbys
+
 E)¿Su estado de ánimo se ha visto afectado de manera negativa debido a el encierro que
 genera la cuarentena?
 -Si
 -No
 -No lo se
+
 F)¿Tu familia te escucha cuando algo te está afectando mentalmente?
 -Si
 -No
 -Pocas veces
+
 G)¿La cuarentena le ha hecho creer a usted en algún momento que padece de coronavirus
 o lo ha vuelto hipocondríaco?
 -Si
