@@ -16,17 +16,23 @@ precisamente dura poco.
 # Identificacion de los interesados
 
 ## Personas que usaran el sistema
+
 -estudiantes de la institución educativa Diego Echavarria Misas cursando los grados 10 y 11
+
 -profesores y psicólogos
 
 ## Personas interesadas en el sistema
 
 -Psicólogos
+
 -Administración de la institución educativa Diego Echavarria Misas
+
 -otros sitios webs similes
 
 ## Entidades
 
 -Instituciones
+
 -gobierno
+
 -entidades públicas
