@@ -8,5 +8,5 @@ Integrantes:
 
 • Andrés Bejarano
 
-• Javier Gonzalez Pacheco
+• Javier González Pacheco
 
