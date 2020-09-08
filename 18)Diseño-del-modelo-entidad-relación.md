@@ -1,0 +1,1 @@
+![MER](https://github.com/tafurbrayan/Equipo5_DEM_ppi2020/blob/master/MER.jpeg?raw=true)
